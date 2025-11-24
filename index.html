@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Cargo-EX</title>
+
+	<link rel="stylesheet" href="css/style.css"> <!-- підлючення файлу зі стилями -->
+</head>
+
+
+<body>
+
+	<header>
+
+		<!-- верх сайту -->
+
+		<nav>
+      <div class="title">Cargo-EX</div>
+	  <!-- Бургер меню(видно тільки для телефонів(екранів менше 768 пікселів)) -->
+	  <div class="burger" id="burger">
+	<!-- Три риски для дизайну бургер меню -->
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  		<!-- Хедер з "маяками" -->
+			<div class="menu" id="menu">
+				<a href="#aboutus">Про нас</a>
+				<a href="#services">Послуги</a>
+				<a href="#prices">Тарифи</a>
+				<a href="#gallery">Галерея</a>
+				<a href="#contacts">Контакти</a>
+			</div>
+		</nav>
+    <div class="header-divider"></div>
+	<!-- Головна сторінка -->
+    <div class="main">
+      <video autoplay muted loop id="myVideo">
+      <source src="video/Video.mp4" type="video/mp4">
+    </video>
+     <div class="overlay"></div>
+    <h1>Надійні вантажні перевезення<br>по Україні та Європі</h1>
+    <p>Швидко. Безпечно. З контролем на кожному етапі доставки.</p>
+    <div class="main-buttons">
+      <button class="btn-primary">Розрахувати доставку</button>
+      <button class="btn-outline">Замовити дзвінок</button>
+    </div>
+  </div>
+
+	<div class="container-image">
+    <img 
+    srcset="
+    image/bg_very_small.jpg 400w,
+    image/bg_small.jpg 800w,
+    image/bg.jpg 1200w"
+    sizes="
+    (max-width: 400px) 200px,
+    (max-width: 800px) 400px,
+    1000px"
+    src="image/bg.jpg"
+    alt="Фонове адаптивне зображення"/>
+  </div>
+		
+
+	</header>
+
+
+
+	<main>
+		<!-- основна частина сайту -->
+
+		<!-- Про нас -->
+		<section id="aboutus" class="about">
+      <h2>Про нас</h2>
+      <p>Cargo-EX - логістична компанія з 8-річним досвідом. Ми обслуговуємо більше 2 000 клієнтів щорічно, пропонуємо комплексну логістику, страхування вантажів та онлайн-трекинг в режимі 24/7.</p>
+      <div class="advantages">
+		<div class="adv-card">
+			<h3>Швидка доставка</h3>
+			<p>1–3 дні по країні</p>
+		</div>
+		<div class="adv-card">
+			<h3>Контроль вантажу</h3>
+			<p>Трекінг у режимі 24/7</p>
+		</div>
+		<div class="adv-card">
+			<h3>Страхування</h3>
+			<p>До 100% вартості</p>
+		</div>
+	</div>
+
+    </section>
+
+    <!-- Послуги -->
+    <section id="services" class="services">
+  <h2>Наші послуги</h2>
+
+  <div class="service-grid">
+    <div class="service-card">
+      <h3>Міжміські перевезення</h3>
+      <p>Вантажі до 3 т, 5–10 т по всій Україні.</p>
+      <a href="#">Деталі →</a>
+    </div>
+
+    <div class="service-card">
+      <h3>Міжнародні вантажі</h3>
+      <p>Перевезення в ЄС, Польщу, Німеччину, Чехію.</p>
+      <a href="#">Деталі →</a>
+    </div>
+
+    <div class="service-card">
+      <h3>Складське зберігання</h3>
+      <p>Охоронюваний та опалюваний склад 1200 м² у Львові.</p>
+      <a href="#">Деталі →</a>
+    </div>
+
+    <div class="service-card">
+      <h3>Експедування та пакування</h3>
+      <p>Професійне пакування, оформлення документів і супровід вантажу.</p>
+      <a href="#">Деталі →</a>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Тарифи -->
+   <section id="prices" class="prices">
+  <h2>Тарифи</h2>
+
+  <table class="price-table">
+    <thead>
+      <tr>
+        <th>Тариф</th>
+        <th>Ціна</th>
+        <th>Термін</th>
+        <th>Дії</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr class="selectable">
+        <td>Економ</td>
+        <td>від 8 грн/км</td>
+        <td>5–7 днів</td>
+        <td><button class="btn-orange">Обрати</button></td>
+      </tr>
+      <tr class="selectable">
+        <td>Стандарт</td>
+        <td>від 12 грн/км</td>
+        <td>2–4 дні</td>
+        <td><button class="btn-orange">Обрати</button></td>
+      </tr>
+      <tr class="selectable">
+        <td>Експрес</td>
+        <td>від 20 грн/км</td>
+        <td>1–2 дні</td>
+        <td><button class="btn-orange">Обрати</button></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p class="price-note">* Ціни можуть змінюватися в залежності від об'ємів та умов вантажу.</p>
+</section>
+
+
+    <!-- Галерея -->
+    <section id="gallery" class="gallery">
+  <h2>Наш автопарк та склади</h2>
+
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <img src="image/truck1.jpg" alt="Вантажівка MAN TGX">
+      <p>Флот • вантажівка MAN TGX</p>
+    </div>
+
+    <div class="gallery-item">
+      <img src="image/warehouse.jpg" alt="Склад 1200 м²">
+      <p>Склад • 1200 м²</p>
+    </div>
+
+    <div class="gallery-item">
+      <img src="image/truck2.jpg" alt="Вантажівка MAN TGX">
+      <p>Флот • вантажівка Semi Truck</p>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Контакти -->
+   <section id="contacts" class="delivery">
+  <h2>Замовити доставку</h2>
+
+  <div class="delivery-container">
+    <div class="delivery-info">
+      <h3>Контакти</h3>
+      <p><strong>Телефон:</strong> +38 (067) 335 7401</p>
+      <p><strong>E-mail:</strong> info@cargo-ex.ua</p>
+      <p><strong>Адреса:</strong> м. Львів, вул. Логістична, 12</p>
+      <p><strong>Графік:</strong> Пн–Пт: 08:00–20:00, Сб: 09:00–14:00</p>
+    </div>
+
+    <form class="delivery-form">
+      <label>Ім'я *</label>
+      <input type="text" placeholder="Введіть ваше ім’я" required>
+
+      <label>Телефон *</label>
+      <input type="tel" placeholder="+38 (0XX) XXX-XXXX" required>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Звідки</label>
+          <input type="text" placeholder="м. Львів">
+        </div>
+        <div class="form-group">
+          <label>Куди</label>
+          <input type="text" placeholder="м. Київ">
+        </div>
+      </div>
+
+      <label>Вага / об’єм</label>
+      <input type="text" placeholder="Напр. 200 кг або 3 м³">
+
+      <label>Коментар</label>
+      <textarea rows="4" placeholder="Введіть додаткову інформацію"></textarea>
+
+      <button type="submit" class="btn-orange">Надіслати</button>
+    </form>
+  </div>
+</section>
+
+
+  </main>
+  			<!-- Дно сайта(футер) -->
+  <footer>
+    <p>© 2025 Cargo-EX. Усі права захищені. Політика Конфіденційності</p>
+  </footer>
+
+  			<!-- Скрипт для роботи бургера -->
+  <script>
+  const burger = document.getElementById('burger');
+  const menu = document.querySelector('.menu');
+  
+  //	<!-- Відкриває / закриває меню при кліку на бургер -->
+  burger.addEventListener('click', () => {
+    burger.classList.toggle('active');
+    menu.classList.toggle('active');
+  });
+
+  // 	<!-- Закриває меню при кліку на будь-який пункт -->
+  document.querySelectorAll('.menu a').forEach(link => {
+    link.addEventListener('click', () => {
+      menu.classList.remove('active');
+      burger.classList.remove('active');
+    });
+  });
+</script>
+
+
+</body>
+</html>

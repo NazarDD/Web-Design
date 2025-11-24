@@ -1,0 +1,560 @@
+* {
+	padding: 0; 
+	/* встановлюємо внутрішній відступ для всіх елементів сайту на 0 */
+	margin: 0;
+	scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Jost", sans-serif; /*Настроюємо основні параметри шрифту і заднього фону для основи сайту*/
+  margin: 0;
+  background-color: #f6f7f9;
+  color: #000000;
+  scroll-behavior: smooth;
+}
+
+header {
+	height: 100vh; /*повна висота вікна браузера*/
+	position: relative;
+}
+
+h1 {
+	font-family: "Unbounded", sans-serif; /*додаємо кастомний шрифт до заголовку h1*/
+	font-size: 40px;
+	font-weight: 500;
+	line-height: 1.4em; /*висота рядка*/
+	padding-top: 50px;
+}
+
+a {
+	text-decoration: none; /* знімаємо стандартні стилі з гіперпосилань, щоб можна було давати їм будь-який колір */
+	margin-left: -18px;
+}
+
+
+nav {
+	height: 30px; /*задаємо висоту блоку з навігацією*/
+	background-color: #173A5E;
+	color: white;
+	display: flex;
+	justify-content: space-between;
+	align-items: center; /*вирівнюємо флекс-елементи по центру (по висоті)*/
+	padding: 10px 20px;
+  	font-size: 16px;
+	font-weight: 400;
+	position: fixed;
+	z-index: 20;
+	width: 98%;
+}
+
+.title {
+	font-weight: 600;
+	font-size: 24px;
+}
+
+h2 {
+  font-size: 32px;
+  color: #173A5E;
+  margin-bottom: 50px;
+}
+
+.menu {
+	height: 100%;
+	display: flex;
+	align-items: right; 
+	margin: 0;
+	padding: 0;
+	gap: 0px; /*відступ між флекс-елементами*/
+}
+
+.menu a {
+	height: 100%;
+	width: 110px;
+	color: white;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.header-divider {
+  position: fixed;         /* закріплюєм під навбаром */
+  top: 50px;              
+  left: 0;
+  width: 100vw;            /* повна ширина екрана */
+  height: 8px;
+  background-color: #FF7A18;
+  z-index: 99;
+}
+
+.main {
+  padding: 60px 20px 40px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.main h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.main p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.main-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn-primary, .btn-outline, .btn-orange { 
+  border-radius: 6px; /*Настроюємо дизайн "кнопок" */
+  font-weight: 600;
+  padding: 12px 28px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background: #FF7A18;
+  color: #fff;
+  border: none;
+}
+
+.btn-primary:hover { background-color: #4fa9ed; }
+
+.btn-outline {
+  background: #fff;
+  border: 2px solid #173A5E;
+  color: #173A5E;
+}
+
+.btn-outline:hover {
+  background: #173A5E;
+  color: #fff;
+}
+
+.btn-orange {
+  background: #FF7A18;
+  color: #fff;
+  border: none;
+  font-size: 17px;
+  padding: 12px 22px;
+  width: 100%;
+}
+
+.btn-orange:hover {
+  background: #4fa9ed;
+  color: #c7c4c4;
+}
+
+.container-image {
+  margin-top: -10px; /*Основна настройка для всіх зображень*/
+  padding-bottom: 80px;
+}
+
+.container-image img {
+  width: 80%; 
+  max-width: 1000px;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
+
+section {  /*Задаєм основні параметри всім секціям*/
+  padding: 100px 10%;
+  text-align: center;
+}
+
+/*Про нас*/
+.about p {
+  max-width: 900px;
+  margin: 0 auto;
+  line-height: 1.6;
+  font-size: 18px;
+  color: #1A2B44;
+}
+
+.advantages {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.adv-card {
+  background: #fff;
+  color: #173A5E;
+  padding: 30px;
+  border: 2px solid #173A5E;;
+  width: 300px;
+}
+
+/*Послуги*/
+.services {
+  padding: 80px 40px;
+}
+
+.service-grid { /*Сітка на 2 стовпця*/
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.service-card {
+  background: #fff;
+  color: #173A5E;
+  padding: 30px 25px;
+  border: 2px solid #E8EAED;
+  margin-bottom: 20px;
+  text-align: left;
+  border-radius: 15px;
+}
+/*Дизайн тексту всередині послуг*/
+.service-card h3 { font-size: 20px; color: #173A5E; margin-bottom: 10px; }
+.service-card p { font-size: 16px; color: #555; margin-bottom: 20px; line-height: 1.5; }
+.service-card a { color: #FF7A18; font-weight: 500; padding-left: 20px;}
+
+/*Тарифи*/
+.price-table { /*Основна таблиця тарифів*/
+  width: 95%;
+  max-width: 1100px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.selectable:hover { /*Зміна кольору при наведенні*/
+  background: #cecfd1;
+}
+
+.price-table th { /*"Категорії" таблиць*/
+  background: #173A5E;
+  color: #fff;
+  padding: 18px 20px;
+  text-align: center;
+  font-weight: 600;
+  border-right: 3px solid #dcdfe3;
+}
+
+.price-table td { /*Оформлення тексту таблиць*/
+  padding: 16px 20px;
+  border-bottom: 3px solid #dcdfe3;
+  border-right: 3px solid #dcdfe3;
+  color: #173A5E;
+  text-align: center;
+}
+
+.price-note { /*Примітка під таблицею*/
+  margin-top: 15px;
+  font-size: 15px;
+  color: #6b7280;
+  font-style: italic;
+}
+
+/*Галерея*/
+.gallery-grid { /*Сітка для зображень*/
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.gallery-item { /*Оформлення зображення(зображення + текст)*/
+  background: #fff;
+  border: 1px solid #dcdfe3;
+  border-radius: 8px;
+  width: 360px;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.gallery-item p {
+  margin: 10px 0 15px;
+  font-size: 17px;
+  color: #173A5E;
+  font-weight: 500;
+}
+
+/*Контакти та форма замовлення доставки*/
+.delivery-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.delivery-info, .delivery-form {
+  border-radius: 8px;
+  border: 3px solid #E8EAED;
+}
+
+.delivery-info { /*Контакти*/
+  background: #f1f3f6;
+  padding: 30px 40px;
+  width: 340px;
+}
+
+.delivery-info h3 { font-size: 22px; color: #173A5E; margin-bottom: 20px; }
+.delivery-info p { color: #173A5E; margin: 10px 0; font-size: 16px; }
+
+.delivery-form { /*Основа форми*/
+  background: #fff;
+  border: 1px solid #dcdfe3;
+  padding: 30px 40px;
+  width: 500px;
+}
+
+.delivery-form label { /*Мітка що потрібно ввести*/
+  display: block;
+  font-size: 15px;
+  color: #173A5E;
+  margin: 15px 0 5px;
+  font-weight: 500;
+}
+
+.delivery-form input,
+.delivery-form textarea { /*Зона куди вводити данні*/
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+.form-row { /*Відступ*/
+  display: flex;
+  gap: 20px;
+}
+
+.btn-orange {
+  width: 100%;
+  margin-top: 20px;
+}
+
+/*Футер*/
+footer {
+  background: #173A5E;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+}
+
+/*Бургер*/
+.burger {
+  display: none;  /*Виключено за замовчуванням щоб включалось тільки коли екран 768+ пікселів*/
+  flex-direction: column;
+  justify-content: space-between;
+  width: 26px;
+  height: 18px;
+  cursor: pointer;
+  margin-left: auto;
+  margin-right: 50px;
+}
+
+.burger span { /*Дизайн "палочок" для кнопки бургера*/
+  display: block;
+  height: 3px;
+  background: #fff;
+  border-radius: 3px;
+}
+
+
+
+@media (max-width: 768px) { /*Параметри для телефонів і вузьких екранів*/
+
+  .burger {
+    display: flex; /*показує бургер*/
+    margin-left: auto;
+    margin-right: 40px;
+  }
+
+  /*Хедер*/
+  .menu.active {
+    display: flex; /*показує меню з маячками при натисканні*/
+  }
+
+  .menu {
+	display: none; /*Виключаєм, щоб воно зявлялось при нажатті на бургер*/
+    position: fixed;
+    top: 58px; /*нижче хедера*/
+	left: 0;
+    width: 98%;
+    height: auto;
+    background: #173A5E;
+    flex-direction: column; /*Робимо рядками а не стовпцями*/
+    align-items: center;
+    padding: 20px 0;
+    gap: 15px;
+	border: 5px solid #FF7A18;
+  }
+
+
+  /*Головна сторінка*/
+  .main {
+    padding: 100px 20px 40px;
+    text-align: center;
+  }
+
+  .main h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+
+  .main p {
+	max-width: 270px;
+    font-size: 17px;
+    margin-bottom: 25px;
+  }
+
+  .main-buttons {
+    flex-direction: row; /*Міняємо кнопки з вертикального на горизонтальне "положення"*/
+    gap: 12px;
+  }
+
+  header {
+	height: 80vh; /*Скорочуєм "синю зону" а то велика*/
+  }
+
+  /*Про нас*/
+  .advantages {
+    flex-direction: column; /*Ставим по вертикалі замість горизонталі*/
+    align-items: center;
+  }
+
+
+  /*Послуги*/
+  .service-grid {
+    display: flex;
+    flex-direction: column; /*Ставим по вертикалі замість горизонталі*/
+    align-items: center;
+  }
+
+  .service-card {
+    width: 90%;
+  }
+
+
+  /*Тарифи*/
+  .price-table,
+  .price-table thead,
+  .price-table tbody,
+  .price-table tr,
+  .price-table th,
+  .price-table td {
+    display: block; /*Ставим по вертикалі замість горизонталі(тобто тепер не таблиця а блоки)*/
+    width: 100%;
+  }
+
+  .price-table thead {
+    display: none; /*Виключаємо таблицю*/
+  }
+
+  .price-table {
+    background: transparent; /*Видаляємо фон виключеної таблиці*/
+  }
+
+  .price-table tr {
+    background: #ffffff;
+    border: 1px solid #dcdfe3; /*Дизайним нові блоки*/
+    border-radius: 12px;
+    margin: 20px auto;
+    padding: 18px 20px;
+    width: 92%; /*більше повітря по краях(щоб не в упор)*/
+	box-sizing: border-box; /*Виправляєм криве обрізання*/
+  }
+
+  .price-table td {
+    border: none;
+    text-align: left; /*Редизайним текст*/
+    padding: 8px 0;
+    line-height: 1.4;
+  }
+
+  .price-table td:not(:last-child) {
+    border-bottom: 1px solid #aaacad; /*Добавляєм полосу між рядками для стилю*/
+    padding-bottom: 10px;
+    margin-bottom: 8px;
+  }
+
+  /*Галерея*/
+  .gallery-grid {
+    flex-direction: column; /*Ставим по вертикалі замість горизонталі*/
+    align-items: center;
+  }
+
+  .gallery-item {
+    width: 90%;
+  }
+
+
+  /*Контакти і форма*/
+  .delivery-container {
+    flex-direction: column; /*Ставим по вертикалі замість горизонталі*/
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .delivery-info,
+  .delivery-form {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 24px 20px;
+    box-sizing: border-box;
+  }
+
+
+  .delivery-info p {
+    font-size: 15px;
+    margin: 6px 0;
+  }
+
+  .delivery-form label {
+    font-size: 18px;
+  }
+
+  .form-row {
+    flex-direction: column; /*Ставим по вертикалі замість горизонталі(Звідки/Куди)*/
+    gap: 10px;
+  }
+
+  .delivery-form input,
+  .delivery-form textarea {
+    width: 90%;
+    font-size: 15px;
+  }
+
+}
+
+/*Відео фон*/
+#myVideo {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+  z-index: -1;
+}
+
+/*Затемнення відео*/
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45); /* Прозорий чорний колір */
+  z-index: -1;
+}
